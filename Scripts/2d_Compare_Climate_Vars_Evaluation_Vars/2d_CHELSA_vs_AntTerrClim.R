@@ -220,7 +220,7 @@ diff_panel <- function(r, t) make_panel(r, t, diff_min, diff_max, diff_values, "
 chelsa_row <- plot_spacer() + temp_panel(CH_agg, "CHELSA (MPI-ESM1-2-HR)") + plot_spacer() +
   plot_layout(widths = c(0.5, 1, 0.5))
 model_row <- function(m) {
-  temp_panel(md[[m]]$temp, paste0(m, " (MPI-ESM1)")) + plot_spacer() +
+  temp_panel(md[[m]]$temp, paste0(m, " (MPI-ESM1-2-LR)")) + plot_spacer() +
     diff_panel(md[[m]]$diff, paste0(m, " \u2212 CHELSA")) +
     plot_layout(widths = c(1, 0.015, 1))
 }
