@@ -86,20 +86,34 @@ AntTerrClim was processed on the Queensland University of Technology High Perfor
 
 The main R packages used were :
 
-‘terra’ (v. 1.9-34)  
+‘terra’ (v. 1.9-34)
+
 ‘here’ (v. 1.0.2) 
+
 ‘arrow’ (v. 25.0.0) 
+
 ‘dplyr’ (v. 1.2.1) 
+
 ‘glue’ (v. 1.8.1) 
+
 ‘gdalraster’ (v. 2.6.1)
+
 ‘vapour’ (v. 0.16.0)
+
 ‘lubridate’ (v. 1.9.5)
+
 ‘purrr’ (v. 1.2.2)
+
 ‘ncdf4’ (v. 1.24)
+
 ‘predicts’ (v. 0.2-2)
+
 ‘ggplot2’ (v. 4.0.3)
+
 ‘patchwork’ (v. 1.3.2)
+
 ‘bowerbird’ (v. 0.19.3) 
+
 ‘Metrics’ (v. 0.1.4) 
 
 
