@@ -4,7 +4,7 @@
 
 Charlotte R. Patterson, Kate J. Helmstedt, Michael Sumner, Jasmine R. Lee, Aleks Terauds, Ella Gilbert, Justine D. Shaw (2026). _Submitted_.
 
-Cite this code as "Patterson, C. R. (2026). Code in support of “High-resolution data for projecting climate change impacts on Antarctic terrestrial environments and biodiversity” (Version 1.0.0). Zenodo. [DOI]."
+Cite this code as "Patterson, C. R. (2026). Code in support of “High-resolution data for projecting climate change impacts on Antarctic terrestrial environments and biodiversity” (Version 1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.24840420]."
 
 ## Project overview
 
