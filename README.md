@@ -80,6 +80,10 @@ Mottram, R., Mooney, P. A., Äijälä, C., van de Berg, W. J., Bezhenar, R., Bha
 
 Nielsen, E. S. B., Katurji, M., Zawar-Reza, P. & Meyer, H. (2023). Antarctic daily mesoscale air temperature dataset derived from remotely sensed land and ice surface temperature – AntAir ICE. PANGAEA, https://doi.org/10.1594/PANGAEA.954750
 
+## Funding acknowledgement
+
+This work was funded by the Australian Research Council (ARC) SRIEAS Grant SR200100005 Securing Antarctica's Environmental Future, an Australian Research Council Research Training Stipend, the Queensland University of Technology Centre for Data Science, the Trans-Antarctic Association, and an Australian Research Council Discovery Early Career Researcher Award (DE250101182) funded by the Australian Government.
+
 
 ## Session details
 AntTerrClim was processed on the Queensland University of Technology High Performance Computing infrastructure. 
